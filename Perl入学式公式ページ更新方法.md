@@ -1,3 +1,5 @@
+Issue 用プライベートリポジトリ Perl-Entrance-Committee の Wiki にこの文書は移しました。
+
 ## 公式ページ
 - GitHub Pagesというサービスを利用してGitHub上にホストしている
 - 静的ページ
